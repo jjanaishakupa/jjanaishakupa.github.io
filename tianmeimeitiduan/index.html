@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天镁媒体短视频_短视频拍摄制作_企业品牌短视频代运营</title>
+<meta name="description" content="天镁媒体短视频专注企业品牌短视频全案服务，提供短视频拍摄制作、账号代运营、内容策划与投放增长，助力品牌在抖音与视频号高效获客。">
+<meta name="keywords" content="天镁媒体短视频,短视频拍摄制作,企业短视频代运营,品牌短视频策划,短视频内容营销">
+<link rel="canonical" href="https://www.tianmeimedia.example/">
+<meta property="og:title" content="天镁媒体短视频_短视频拍摄制作_企业品牌短视频代运营">
+<meta property="og:description" content="天镁媒体短视频以策略、拍摄、制作、运营一体化服务，帮助品牌在短视频平台获得持续曝光与客户线索。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#12203a;
+  --ink-soft:#3b4a63;
+  --brand:#0f4c81;
+  --brand-2:#1a7fb8;
+  --accent:#f2733d;
+  --accent-soft:#ffe6da;
+  --line:#dbe3ee;
+  --bg:#f4f8fc;
+  --bg-deep:#0c1a2e;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,76,129,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.6rem)}
+h2{font-size:clamp(1.4rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section--alt{background:var(--white)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;
+  color:var(--brand-2);background:#e7f2fa;border-radius:999px;
+  padding:.3rem .85rem;margin-bottom:.9rem;font-weight:600;
+}
+.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-soft);max-width:64ch}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.02em}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.logo span em{color:var(--accent);font-style:normal}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;
+  color:var(--ink-soft);font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e7f2fa;color:var(--brand);text-decoration:none}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.15rem;border-radius:999px;
+  font-weight:700;font-size:.92rem;white-space:nowrap;
+}
+.header-cta:hover{background:var(--brand-2);text-decoration:none}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 520px at 82% -10%,#d5ecfa 0%,rgba(213,236,250,0) 60%),
+    linear-gradient(160deg,#eaf4fb 0%,#f4f8fc 60%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1 span{color:var(--brand)}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.8rem 1.5rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(242,115,61,.28)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(242,115,61,.34)}
+.btn-ghost{background:var(--white);color:var(--brand);border-color:#c5dcee}
+.btn-ghost:hover{background:#e7f2fa;text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--brand)}
+.stat small{color:var(--ink-soft);font-size:.82rem}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-badge{
+  position:absolute;left:-.5rem;bottom:1.2rem;background:var(--white);
+  border:1px solid var(--line);border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--brand);
+}
+.hero-badge em{display:block;font-style:normal;font-weight:500;color:var(--ink-soft);font-size:.78rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8ec}
+.card h3{color:var(--brand);margin-bottom:.5rem}
+.card p{color:var(--ink-soft);margin:0;font-size:.95rem}
+.card-num{
+  width:2.4rem;height:2.4rem;border-radius:10px;display:grid;place-items:center;
+  background:var(--accent-soft);color:#c14f1f;font-weight:800;margin-bottom:.8rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.45rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.work-item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.work-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.work-item img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.work-body{padding:1.1rem 1.2rem 1.3rem}
+.work-body h3{margin-bottom:.35rem;font-size:1.05rem}
+.work-body p{color:var(--ink-soft);font-size:.9rem;margin:0}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:#e7f2fa;border-radius:6px;padding:.15rem .5rem;margin-bottom:.6rem;
+}
+.empty-tip{color:var(--ink-soft);font-size:.95rem;padding:1rem;display:none}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{background:var(--white);border-left:4px solid var(--brand-2);border-radius:12px;padding:1.2rem;box-shadow:0 4px 14px rgba(15,76,129,.06)}
+.step h3{font-size:1.05rem}
+.step h3::before{counter-increment:step;content:"0" counter(step) " · ";color:var(--accent)}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* table */
+.table-scroll{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:var(--white)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.94rem}
+caption{text-align:left;padding:.9rem 1.1rem;color:var(--ink-soft);font-size:.9rem}
+th,td{padding:.85rem 1.1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#eaf3fa;color:var(--brand);font-weight:700}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f7fbff}
+.badge-yes{color:#0a7a4a;font-weight:700}
+.badge-meh{color:#a06118;font-weight:700}
+
+/* faq */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f8fd}
+.faq-q span.icon{color:var(--accent);font-size:1.2rem;transition:transform .2s ease;flex:0 0 auto}
+.faq-item.open .faq-q span.icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.05rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* articles */
+.post{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;display:flex;flex-direction:column;gap:.5rem}
+.post .meta{font-size:.8rem;color:var(--ink-soft);letter-spacing:.04em}
+.post h3{font-size:1.08rem;margin:0}
+.post p{font-size:.93rem;color:var(--ink-soft);margin:0}
+.post-actions{display:flex;gap:.6rem;margin-top:.6rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.35rem .85rem;font-size:.83rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;transition:all .16s ease;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#ffeae0;border-color:var(--accent);color:#c14f1f}
+.act.saved{background:#e7f2fa;border-color:var(--brand);color:var(--brand)}
+
+/* modal & toast */
+.modal{
+  position:fixed;inset:0;z-index:100;background:rgba(12,26,46,.55);
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:var(--white);border-radius:18px;padding:1.6rem;max-width:460px;width:100%;
+  box-shadow:0 24px 60px rgba(12,26,46,.35);position:relative;
+}
+.modal-box h3{color:var(--brand)}
+.modal-box p{font-size:.93rem;color:var(--ink-soft)}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:none;background:#eef4fa;color:var(--ink-soft);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.field{width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;font:inherit;margin-bottom:.8rem}
+.field:focus{border-color:var(--brand-2);outline:none}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;z-index:200;transition:transform .3s ease;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:90;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--white);color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .25s ease;
+}
+.to-top.show{opacity:1;visibility:visible}
+
+/* footer */
+.site-footer{background:var(--bg-deep);color:#c8d6e6;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#9fc6e4}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.footer-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.footer-grid li{margin-bottom:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8fa8c0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.newsletter-form{display:flex;gap:.5rem;margin-top:.8rem}
+.newsletter-form input{
+  flex:1;min-width:0;padding:.55rem .8rem;border-radius:10px;border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:.9rem;
+}
+.newsletter-form input::placeholder{color:#9fb6cc}
+.newsletter-form button{
+  border:none;background:var(--accent);color:#fff;border-radius:10px;padding:.55rem 1rem;
+  font-weight:700;cursor:pointer;font-size:.9rem;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(15,76,129,.12);padding:.7rem 1.2rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .header-inner{position:relative}
+  .header-cta{display:none}
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.6rem}
+  .stat{padding:.75rem .4rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .grid-4{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"天镁媒体短视频",
+  "url":"https://www.tianmeimedia.example/",
+  "logo":"https://www.tianmeimedia.example/logo.png",
+  "description":"天镁媒体短视频提供企业品牌短视频拍摄制作、账号代运营与内容营销全案服务。",
+  "areaServed":"中国",
+  "knowsAbout":["短视频拍摄制作","企业短视频代运营","品牌短视频策划","短视频内容营销"],
+  "sameAs":["https://www.douyin.com/","https://channels.weixin.qq.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天镁媒体短视频",
+  "url":"https://www.tianmeimedia.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tianmeimedia.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="天镁媒体短视频 首页">
+      <span class="logo-mark">天</span>
+      <span>天镁<em>媒体短视频</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service">服务内容</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#comparison">服务对比</a></li>
+        <li><a href="#insights">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">免费诊断</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">企业品牌短视频全案服务</span>
+        <h1 id="hero-title">天镁媒体短视频，让<span>企业品牌</span>在短视频里被看见、被记住、被选择</h1>
+        <p class="lead">天镁媒体短视频是一支深耕品牌内容与流量运营的团队，从脚本策划、现场拍摄、后期剪辑到账号代运营与投放增长，为企业提供一体化的短视频解决方案。我们不追逐一天的爆款，而是建立可持续产出、可持续成交的内容体系。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约短视频诊断</a>
+          <a class="btn btn-ghost" href="#works">查看作品案例</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>860+</b><small>年度交付成片</small></div>
+          <div class="stat"><b>120+</b><small>合作品牌客户</small></div>
+          <div class="stat"><b>4.6亿</b><small>累计内容曝光</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="天镁媒体短视频摄制团队在影棚内为品牌客户进行短视频拍摄现场调度" width="900" height="620" loading="eager">
+        <div class="hero-badge">本月开放 8 个拍摄档期<em>含脚本策划与修改</em></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="service" aria-labelledby="service-title">
+    <div class="wrap">
+      <span class="eyebrow">服务内容</span>
+      <h2 id="service-title">天镁媒体短视频的四大核心服务板块</h2>
+      <p class="lead">品牌短视频的价值不止于“拍得好看”。天镁媒体短视频把内容当作一条完整链路：确定说什么、怎么说、谁来说，再通过稳定产能把内容持续送到目标人群面前。</p>
+      <div class="grid grid-4" style="margin-top:1.8rem">
+        <article class="card">
+          <div class="card-num">01</div>
+          <h3>品牌短视频策划</h3>
+          <p>天镁媒体短视频从品牌定位、人群画像与卖点梳理入手，输出季度内容地图与爆点选题库，让每一条短视频都服务于品牌资产积累，而不是随机发挥。</p>
+        </article>
+        <article class="card">
+          <div class="card-num">02</div>
+          <h3>短视频拍摄制作</h3>
+          <p>自有摄制组与后期团队，覆盖口播、探店、产品演示、剧情微短片与人物访谈等形态，提供脚本、分镜、灯光、收音、调色一站式交付。</p>
+        </article>
+        <article class="card">
+          <div class="card-num">03</div>
+          <h3>企业短视频代运营</h3>
+          <p>账号定位、内容排期、标题封面、评论区维护与数据复盘全部托管。天镁媒体短视频按周提供选题与数据报告，按季度校准内容策略。</p>
+        </article>
+        <article class="card">
+          <div class="card-num">04</div>
+          <h3>短视频投放增长</h3>
+          <p>结合自然流测试与付费加热，筛出转化表现最好的内容模型再做放大，帮助企业把预算花在能被验证的短视频素材上。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.6rem;color:#3b4a63;font-size:.95rem">服务覆盖制造、家居、教育、餐饮、医疗健康、美妆日化与 B2B 软件等行业。不同行业的表达方式差异很大，天镁媒体短视频坚持先做行业研究，再动手拍摄。</p>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <span class="eyebrow">作品案例</span>
+      <h2 id="works-title">天镁媒体短视频近期交付的代表作品</h2>
+      <p class="lead">点击下方标签可以按类型筛选案例。每一个案例背后，都对应着一套可复用的内容模型与复盘方法。</p>
+      <div class="filter-bar" role="group" aria-label="案例类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部案例</button>
+        <button class="chip" data-filter="brand" aria-pressed="false">品牌片</button>
+        <button class="chip" data-filter="store" aria-pressed="false">探店类</button>
+        <button class="chip" data-filter="product" aria-pressed="false">产品演示</button>
+        <button class="chip" data-filter="person" aria-pressed="false">人物访谈</button>
+      </div>
+      <div class="grid grid-3" id="workGrid">
+        <article class="work-item" data-cat="brand">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" alt="家居品牌短视频拍摄现场，摄影师用稳定器拍摄产品展示镜头" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <span class="tag">品牌片</span>
+            <h3>家居品牌年度形象短视频</h3>
+            <p>以“家的时间刻度”为叙事线索，串联三代家庭的生活片段，上线两周进入平台家居类目热榜前二十。</p>
+          </div>
+        </article>
+        <article class="work-item" data-cat="store">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=70" alt="咖啡门店短视频探店拍摄，咖啡师在吧台制作饮品" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <span class="tag">探店类</span>
+            <h3>连锁咖啡门店探店短视频矩阵</h3>
+            <p>围绕门店动线、招牌产品与店员故事连续产出四十五支短视频，带动区域门店到店核销率明显提升。</p>
+          </div>
+        </article>
+        <article class="work-item" data-cat="product">
+          <img src="https://images.unsplash.com/photo-1600170311833-c2cf5280ce49?auto=format&fit=crop&w=700&q=70" alt="工业设备产品演示短视频拍摄，工程师展示设备操作细节" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <span class="tag">产品演示</span>
+            <h3>工业设备产品功能演示片</h3>
+            <p>用剖切镜头与动画结合讲清设备内部结构，把抽象参数变成看得见的工艺优势，客户线索成本下降明显。</p>
+          </div>
+        </article>
+        <article class="work-item" data-cat="person">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=70" alt="企业创始人人物访谈短视频拍摄，主讲人坐在镜头前讲述创业经历" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <span class="tag">人物访谈</span>
+            <h3>创始人系列人物访谈短视频</h3>
+            <p>用十二支访谈短片建立品牌人格，把创始人从“公司名称背后的名字”变成有观点、可被记住的行业面孔。</p>
+          </div>
+        </article>
+        <article class="work-item" data-cat="brand">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=700&q=70" alt="教育机构品牌短视频拍摄，教学场景中的师生互动" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <span class="tag">品牌片</span>
+            <h3>教育机构品牌故事短视频</h3>
+            <p>以一位学员三年的成长过程为主线，克制地呈现教学内容，让家长在六十秒内理解机构的课程逻辑。</p>
+          </div>
+        </article>
+        <article class="work-item" data-cat="product">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=70" alt="美妆日化产品短视频拍摄，产品特写与质地展示" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <span class="tag">产品演示</span>
+            <h3>美妆新品短视频卖点测试</h3>
+            <p>同一款新品制作六个不同开场钩子的版本做小预算测试，最终保留胜出版本进行规模化内容复制。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选条件下暂无案例，请切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <span class="eyebrow">制作流程</span>
+      <h2 id="process-title">天镁媒体短视频的标准化作业流程</h2>
+      <p class="lead">标准化不是为了千篇一律，而是为了减少反复沟通带来的损耗，让创作时间真正花在内容本身。</p>
+      <div class="process" style="margin-top:1.8rem">
+        <div class="step">
+          <h3>需求沟通与诊断</h3>
+          <p>梳理品牌现状、竞品表现与目标人群，明确短视频在生意链路中承担的角色，是一次性的曝光，还是长期的成交入口。</p>
+        </div>
+        <div class="step">
+          <h3>脚本策划与过审</h3>
+          <p>输出分镜脚本与参考样片，逐条确认台词、画面与合规要点，确认后再进入拍摄，避免现场临时改动。</p>
+        </div>
+        <div class="step">
+          <h3>现场拍摄与执行</h3>
+          <p>导演、摄像、灯光、录音分工明确，按分镜推进，同步建立素材命名与备份规范，保证后期可追溯。</p>
+        </div>
+        <div class="step">
+          <h3>后期制作与发布</h3>
+          <p>剪辑、调色、字幕、配乐与封面统一产出，交付成片的同时附上发布时间与标题建议，便于账号方直接上线。</p>
+        </div>
+      </div>
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <div class="card">
+          <h3>数据复盘怎么做</h3>
+          <p>每条短视频上线后，天镁媒体短视频都会记录完播率、互动率、主页访问与线索数量，按“内容模型—表现—可复制性”三个维度标注，季度末形成内容复盘报告，指导下一次策划。</p>
+        </div>
+        <div class="card">
+          <h3>交付标准与责任边界</h3>
+          <p>成片提供横版与竖版两种比例与多平台适配版本，源素材按约定周期归档备份。企业与天镁媒体短视频在策划、审核、发布三个节点各自确认，权责清晰，减少扯皮。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comparison" aria-labelledby="comparison-title">
+    <div class="wrap">
+      <span class="eyebrow">服务对比</span>
+      <h2 id="comparison-title">不同短视频合作方式的差异在哪里</h2>
+      <p class="lead">企业选择短视频服务时，常见的困惑是报价差异巨大却看不出差别。下表对比了三种常见合作方式在落地层面的真实差异。</p>
+      <div class="table-scroll" style="margin-top:1.4rem">
+        <table>
+          <caption>天镁媒体短视频整理：三类合作方式在关键环节的表现对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">对比维度</th>
+              <th scope="col">基础拍摄外包</th>
+              <th scope="col">团队自建</th>
+              <th scope="col">天镁媒体短视频全案</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">脚本原创度</th>
+              <td>以客户脚本为主</td>
+              <td>依赖内部创意能力</td>
+              <td class="badge-yes">品牌属性 + 行业洞察双重打磨</td>
+            </tr>
+            <tr>
+              <th scope="row">内容持续性</th>
+              <td>单次采购，容易断档</td>
+              <td>受人员流动影响</td>
+              <td class="badge-yes">按季度排期，稳定周更</td>
+            </tr>
+            <tr>
+              <th scope="row">数据复盘机制</th>
+              <td>基本不做</td>
+              <td>有数据但缺方法论</td>
+              <td class="badge-yes">按内容模型归档复盘</td>
+            </tr>
+            <tr>
+              <th scope="row">投放与自然流衔接</th>
+              <td>交付即结束</td>
+              <td>需要额外学习成本</td>
+              <td class="badge-yes">素材测试后再放大投放</td>
+            </tr>
+            <tr>
+              <th scope="row">人员成本</th>
+              <td>单条价格低、隐性成本高</td>
+              <td>编导、摄影、后期全岗位投入</td>
+              <td class="badge-meh">按月结算，人员成本可预算</td>
+            </tr>
+            <tr>
+              <th scope="row">适配场景</th>
+              <td>一次性活动记录</td>
+              <td>已有成熟内容团队</td>
+              <td class="badge-yes">需要长期品牌内容积累</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.4rem;color:#3b4a63">需要注意的是，天镁媒体短视频并不认为自建团队一定不好。当企业已有清晰的品牌主张与稳定的内容产能时，外部团队更适合承担标准品拍摄与新形态测试；而在品牌起步阶段，全案服务通常能更快跑通内容模型。</p>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="insights" aria-labelledby="insights-title">
+    <div class="wrap">
+      <span class="eyebrow">行业观察</span>
+      <h2 id="insights-title">天镁媒体短视频的行业观察与内容笔记</h2>
+      <p class="lead">短视频平台规则与用户注意力都在变化。以下笔记来自天镁媒体短视频团队在项目中的真实总结，点击“有用”可以记录你的想法。</p>
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <article class="post" data-post="1">
+          <span class="meta">2026 年 11 月 · 内容策略</span>
+          <h3>企业短视频的第一秒，比后面五十秒都重要</h3>
+          <p>我们统计了今年交付的三百余条企业短视频，开头三秒出现明确问题或明确结果的内容，完播率平均高出两成以上。天镁媒体短视频现在要求脚本第一行就写清“观众为什么要停下来”。</p>
+          <div class="post-actions">
+            <button class="act like-btn" data-count="128">👍 有用 <span>128</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-url="https://www.tianmeimedia.example/insights/1">复制链接</button>
+          </div>
+        </article>
+        <article class="post" data-post="2">
+          <span class="meta">2026 年 10 月 · 拍摄执行</span>
+          <h3>口播类短视频的几处细节，决定专业感</h3>
+          <p>口播不是把人放在镜头前说完就算完成。背景纵深、视线高度、收音干净程度，都会直接影响观众对品牌专业度的判断。天镁媒体短视频在现场会用同一机位先拍一条测试镜头再正式开录。</p>
+          <div class="post-actions">
+            <button class="act like-btn" data-count="96">👍 有用 <span>96</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-url="https://www.tianmeimedia.example/insights/2">复制链接</button>
+          </div>
+        </article>
+        <article class="post" data-post="3">
+          <span class="meta">2026 年 9 月 · 数据复盘</span>
+          <h3>别只看播放量：企业短视频该关注的四个指标</h3>
+          <p>播放量容易带来幻觉。天镁媒体短视频建议企业同时关注完整观看率、主页访问率、评论咨询比和线索转化率。这四个指标共同构成一条内容是否值得复制的判断依据。</p>
+          <div class="post-actions">
+            <button class="act like-btn" data-count="154">👍 有用 <span>154</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-url="https://www.tianmeimedia.example/insights/3">复制链接</button>
+          </div>
+        </article>
+        <article class="post" data-post="4">
+          <span class="meta">2026 年 8 月 · 品牌表达</span>
+          <h3>创始人出镜，企业短视频里最省预算的一种人格化</h3>
+          <p>当创始人愿意真实表达，品牌就有了可以被记住的脸。天镁媒体短视频在创始人访谈项目里，通常先做一到两小时无提纲的闲聊录音，再从真实表达中提炼提纲，这样拍出来的内容更像人话。</p>
+          <div class="post-actions">
+            <button class="act like-btn" data-count="112">👍 有用 <span>112</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-url="https://www.tianmeimedia.example/insights/4">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faq-title">关于天镁媒体短视频的常见疑问</h2>
+      <p class="lead">以下是咨询中被问得最多的几个问题，点击标题即可展开查看解答。</p>
+      <div style="margin-top:1.4rem;max-width:900px">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一条企业短视频大概需要多少制作周期？<span class="icon">+</span></button>
+          <div class="faq-a">单条成品从脚本确认到交付通常需要五到七个工作日。若是季度内容包或账号代运营项目，天镁媒体短视频会按周排期统一拍摄，把批量内容的制作效率和单条质量做平衡。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有专业团队出镜，短视频还能拍好吗？<span class="icon">+</span></button>
+          <div class="faq-a">完全可以。天镁媒体短视频会根据企业资源选择产品特写、场景演示、动画解说、员工日常等不同形态，出镜只是其中一种表现方式，不是必要条件。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短视频代运营包含哪些具体工作？<span class="icon">+</span></button>
+          <div class="faq-a">包括账号定位梳理、月度选题规划、内容拍摄与剪辑、标题封面撰写、发布时间安排、评论区基础维护以及按月出具数据复盘。投放加热属于可选增量服务。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片版权和素材归属怎么算？<span class="icon">+</span></button>
+          <div class="faq-a">合同约定的成片使用权归企业所有，可用于品牌自有渠道传播。天镁媒体短视频如需将项目作为案例展示，会事先取得企业书面同意。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以先小范围试拍再决定长期合作吗？<span class="icon">+</span></button>
+          <div class="faq-a">可以。天镁媒体短视频支持先做三到五条的小批量试拍，跑一轮内容测试并复盘数据，再决定是否进入季度合作。试拍阶段同样提供脚本策划与后期交付。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <span class="eyebrow">开始合作</span>
+      <h2 id="contact-title">预约一次免费的短视频内容诊断</h2>
+      <p class="lead">告诉我们你的行业与目标，天镁媒体短视频会在两个工作日内给出内容方向建议，以及适合你们阶段的服务组合。诊断不收费，也不做硬性推销。</p>
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <div class="card">
+          <h3>合作联系方式</h3>
+          <p>邮箱：hello@tianmeimedia.example<br>电话：400-000-0000<br>工作时间：周一至周五 9:30–18:30</p>
+          <p style="margin-top:.6rem">加微信可领取《企业短视频选题自查清单》一份，天镁媒体短视频客户团队会直接对接。</p>
+          <div class="post-actions">
+            <button class="act" id="openBrief">填写拍摄需求</button>
+            <button class="act copy-btn" data-url="https://www.tianmeimedia.example/">复制官网链接</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>近期可预约档期</h3>
+          <p>十二月第二周剩余 3 个拍摄日，十二月第四周剩余 5 个拍摄日。跨城市拍摄需提前十个工作日确认，以便安排摄制组行程与设备运输。</p>
+          <p style="margin-top:.6rem">建议企业提前准备好产品样品、场地与关键讲稿人，天镁媒体短视频会指派专人跟进前置准备事项。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>天镁媒体短视频</h3>
+        <p style="font-size:.9rem;max-width:34ch">以策略驱动内容，以数据校验表达。天镁媒体短视频致力于成为企业长期信任的短视频合作伙伴。</p>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#service">品牌短视频策划</a></li>
+          <li><a href="#service">短视频拍摄制作</a></li>
+          <li><a href="#service">企业短视频代运营</a></li>
+          <li><a href="#service">短视频投放增长</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#insights">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>订阅内容笔记</h3>
+        <p style="font-size:.9rem">每月一封，分享企业短视频的实操经验与方法论。</p>
+        <form class="newsletter-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="你的邮箱" aria-label="订阅邮箱" required>
+          <button type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天镁媒体短视频 版权所有</span>
+      <span>短视频拍摄制作 · 企业短视频代运营 · 品牌短视频策划</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="briefModal" role="dialog" aria-modal="true" aria-labelledby="briefTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeBrief" aria-label="关闭">✕</button>
+    <h3 id="briefTitle">填写拍摄需求</h3>
+    <p>留下简要信息，天镁媒体短视频团队会尽快与你联系。信息仅用于本次沟通。</p>
+    <input class="field" id="briefName" placeholder="联系人姓名" aria-label="联系人姓名">
+    <input class="field" id="briefContact" placeholder="电话或微信" aria-label="电话或微信">
+    <input class="field" id="briefDesc" placeholder="想拍摄的内容方向" aria-label="内容方向">
+    <button class="btn btn-primary" id="submitBrief" style="width:100%">提交需求</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 案例标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#workGrid .work-item');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      items.forEach(function(it){
+        var match = (f === 'all') || (it.getAttribute('data-cat') === f);
+        it.style.display = match ? '' : 'none';
+        if(match){ visible++; }
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'),10) || 0;
+    var span = btn.querySelector('span');
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.classList.toggle('saved', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '内容已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.getAttribute('data-url');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){
+          showToast('复制失败，请手动复制链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，链接：' + url);
+      }
+    });
+  });
+
+  /* 拍摄需求弹窗 */
+  var briefModal = document.getElementById('briefModal');
+  var openBrief = document.getElementById('openBrief');
+  var closeBrief = document.getElementById('closeBrief');
+  var submitBrief = document.getElementById('submitBrief');
+  openBrief.addEventListener('click', function(){
+    briefModal.classList.add('open');
+    document.getElementById('briefName').focus();
+  });
+  closeBrief.addEventListener('click', function(){ briefModal.classList.remove('open'); });
+  briefModal.addEventListener('click', function(e){
+    if(e.target === briefModal){ briefModal.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && briefModal.classList.contains('open')){
+      briefModal.classList.remove('open');
+    }
+  });
+  submitBrief.addEventListener('click', function(){
+    var name = document.getElementById('briefName').value.trim();
+    var contact = document.getElementById('briefContact').value.trim();
+    if(!name || !contact){
+      showToast('请填写联系人与联系方式');
+      return;
+    }
+    briefModal.classList.remove('open');
+    showToast('需求已提交，我们会尽快联系你');
+    document.getElementById('briefName').value = '';
+    document.getElementById('briefContact').value = '';
+    document.getElementById('briefDesc').value = '';
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请填写有效的邮箱地址');
+      return;
+    }
+    document.getElementById('subEmail').value = '';
+    showToast('订阅成功，感谢关注天镁媒体短视频');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
